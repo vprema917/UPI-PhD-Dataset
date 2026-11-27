@@ -1,0 +1,6 @@
+Hypothesis,Statement (H₁),Test,Result,Decision (α = 0.05)
+H1,Major policy and technology interventions caused a significant change in the growth trend of UPI transactions,Interrupted time series and Chow test,4 of 5 interventions significant; Chow p < 0.0001 at all 3 breaks,Supported
+H2,"Technical decline rates differ significantly across bank types (commercial, payments, RRB, small finance)",Kruskal–Wallis test,"H = 24.88, p < 0.0001",Supported
+H3,Improvement in payment reliability (approval rate) is positively associated with P2M growth,OLS with month effects (71 months),"b = 3.23, p = 0.0290",Supported
+H4,More than half of UPI disputes (chargebacks) are contested by the merchant's bank,One-sample t-test (monthly share vs 50%),"mean 74.2%, t = 13.54, p < 0.0001",Supported
+H5,Regional concentration of UPI usage across states has declined (wider inclusion),Linear trend test on HHI (Jul 2023 – Mar 2026),"slope -0.0054/yr, p = 0.0001",Supported

@@ -1,0 +1,12 @@
+Type,File / sheet,Description,Period,Source,Rows
+Input data,npci_statewise_monthly_2023_2026.csv,State-wise UPI volume,Jul 2023 – Mar 2026,NPCI – UPI Statewise Statistics,1221
+Input data,npci_upi_apps_quarterly_2020_2026.csv,UPI application volumes (quarter-end months),Dec 2020 – Mar 2026,NPCI – UPI Ecosystem Statistics (Apps),22
+Input data,loksabha_upi_frauds_FY2022_2026.csv,UPI fraud cases and amount,FY2021-22 – FY2025-26 (Apr–Nov),"Lok Sabha USQ 2481, Ministry of Finance, 15 Dec 2025",5
+Input data,npci_upi_monthly_2016_2026.csv,"UPI monthly volume, value and banks live",Apr 2016 – Mar 2026,NPCI – UPI Product Statistics,120
+Result,obj5_app_concentration.csv,Output of obj5_inclusion_impact.py,,Computed in Python from the input data,22
+Result,obj5_concentration_trend_test.csv,Output of obj5_inclusion_impact.py,,Computed in Python from the input data,2
+Result,obj5_fraud_exposure_by_fy.csv,Output of obj5_inclusion_impact.py,,Computed in Python from the input data,5
+Result,obj5_hypothesis_tests.csv,Output of obj5_inclusion_impact.py,,Computed in Python from the input data,5
+Result,obj5_policy_recommendations.csv,Output of obj5_inclusion_impact.py,,Computed in Python from the input data,7
+Result,obj5_state_concentration_monthly.csv,Output of obj5_inclusion_impact.py,,Computed in Python from the input data,33
+Result,obj5_state_growth.csv,Output of obj5_inclusion_impact.py,,Computed in Python from the input data,36

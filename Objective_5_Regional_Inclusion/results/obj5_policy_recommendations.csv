@@ -1,0 +1,8 @@
+Stakeholder,Recommendation,Evidence
+NPCI,Publish a merchant-identity registry API so apps can verify a QR code before payment,Disputes: 21.6 lakh in FY2025-26 (O4)
+NPCI,Reduce 'Unclassified' in state-wise data and publish decline-reason splits,Unclassified = 44% of volume (O5)
+RBI,Sandbox escrow and dispute-evidence smart contracts on UPI / e-Rupee rails,71% of chargebacks are contested (O4)
+Banks,Upgrade technical reliability of regional rural and small banks,RRB TD ≈ 2.1% vs 0.5% commercial (O2)
+Banks / PSPs,Use AI anomaly detection on daily decline data to flag outages early,Isolation Forest flagged 18 bank-months (O2)
+Merchants / platforms,Link fees to reliability and dispute risk by category (ODPM),Approval-rate gains raise P2M growth (O3)
+Government,Pair UPI expansion with fraud awareness for new and vulnerable users,"10.64 lakh fraud cases, ₹805 cr, Apr–Nov 2025 (O5)"

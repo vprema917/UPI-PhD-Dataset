@@ -1,0 +1,5 @@
+Variable,Coefficient,Std error,t,p-value
+Intercept,4.5844,1.7541,2.6135,0.0114
+Change in approval rate (pp),3.2273,1.4411,2.2396,0.029
+Change in technical decline rate (pp),3.6946,1.9798,1.8662,0.0672
+Observations / R² (with month effects),71.0,0.6448,,

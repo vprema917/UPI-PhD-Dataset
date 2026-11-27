@@ -1,0 +1,18 @@
+Type,File / sheet,Description,Period,Source,Rows
+Input data,npci_ecosystem_monthly_2020_2026.csv,"P2P / P2M split and remitter / beneficiary approval, business decline and technical decline",Jan 2020 – Mar 2026,NPCI – UPI Ecosystem Statistics,75
+Input data,npci_remitter_banks_FY2025-26.csv,Performance of 54 remitter banks (12-month averages),FY2025-26,NPCI – UPI Member Bank Performance,54
+Input data,npci_remitter_top8_panel_2020_2026.csv,"Monthly volume, business and technical decline of the 8 largest remitter banks",Jan 2020 – Mar 2026,NPCI – Top Remitter Banks,592
+Input data,npci_chargebacks_monthly_2021_2026.csv,"UPI chargebacks (disputes): received, contested, accepted",Mar 2021 – Mar 2026,NPCI – UPI Chargeback Statistics,61
+Input data,loksabha_upi_frauds_FY2022_2026.csv,UPI fraud cases and amount,FY2021-22 – FY2025-26 (Apr–Nov),"Lok Sabha USQ 2481, Ministry of Finance, 15 Dec 2025",5
+Input data,npci_upi_monthly_2016_2026.csv,"UPI monthly volume, value and banks live",Apr 2016 – Mar 2026,NPCI – UPI Product Statistics,120
+Result,obj2_anomalies_by_year.csv,Output of obj2_reliability_risk.py,,Computed in Python from the input data,7
+Result,obj2_bank_clusters.csv,Output of obj2_reliability_risk.py,,Computed in Python from the input data,3
+Result,obj2_banks_with_cluster.csv,Output of obj2_reliability_risk.py,,Computed in Python from the input data,54
+Result,obj2_chargebacks_by_fy.csv,Output of obj2_reliability_risk.py,,Computed in Python from the input data,6
+Result,obj2_fraud_intensity_loksabha.csv,Output of obj2_reliability_risk.py,,Computed in Python from the input data,5
+Result,obj2_isolation_forest_anomalies.csv,Output of obj2_reliability_risk.py,,Computed in Python from the input data,18
+Result,obj2_kruskal_wallis.csv,Output of obj2_reliability_risk.py,,Computed in Python from the input data,2
+Result,obj2_reliability_by_bank_type.csv,Output of obj2_reliability_risk.py,,Computed in Python from the input data,5
+Result,obj2_reliability_by_fy.csv,Output of obj2_reliability_risk.py,,Computed in Python from the input data,7
+Result,obj2_silhouette.csv,Output of obj2_reliability_risk.py,,Computed in Python from the input data,5
+Result,obj2_td_change_test.csv,Output of obj2_reliability_risk.py,,Computed in Python from the input data,1

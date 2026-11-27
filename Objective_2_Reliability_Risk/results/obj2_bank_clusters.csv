@@ -1,0 +1,4 @@
+Cluster,Segment,Banks,Avg monthly volume (Mn),Approved %,BD %,TD %,Debit reversal success %,Examples
+0,Reliable banks,37,512.111,92.216,7.431,0.353,85.454,"State Bank of India, HDFC Bank Ltd., Bank of Baroda"
+2,High business-decline banks,5,346.762,82.656,16.62,0.725,87.861,"India Post Payments Bank Limited, Airtel Payments Bank Limited, Fino Payments Bank Ltd."
+1,High technical-decline banks,12,48.271,87.819,9.813,2.369,55.166,"The Jammu & Kashmir Bank Limited, Uttar Pradesh Gramin Bank, Baroda U.P. Bank"

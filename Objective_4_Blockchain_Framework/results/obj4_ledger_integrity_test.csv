@@ -1,0 +1,11 @@
+Item,Result
+Official records written to ledger,2981
+Source files,10
+Blocks (incl. genesis),13
+Records per block,250
+Consensus,"Permissioned proof-of-authority, 3 validators, regulator read access"
+"Time to build chain (s, this computer)",0.013
+Throughput (records/s),230137
+Integrity check,Chain valid
+Tamper test 1: one value changed in block 6,Merkle root mismatch (record altered) – detected at block 6
+Tamper test 2: block 3 link rewritten,Block hash mismatch – detected at block 3

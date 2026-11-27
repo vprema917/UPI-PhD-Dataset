@@ -1,0 +1,6 @@
+Intervention,Month (T),Source,Growth per month before %,Growth per month after %,"Change in growth per month (b3, pp)",p-value (b3),"Immediate level change (b2, %)",p-value (b2),12 months after vs 12 before (volume %),Significant at 5%
+"UPI 2.0 launched (overdraft, mandates, invoice in inbox)",Aug 2018,"NPCI press release, 16 Aug 2018",20.7546,7.6679,-13.0867,0.0131,-11.8576,0.589,326.9405,Yes
+Zero Merchant Discount Rate (MDR) on UPI and RuPay,Jan 2020,"Government of India, effective 1 Jan 2020",5.9234,6.2715,0.3481,0.8326,-16.1775,0.0547,75.025,No
+COVID-19 national lockdown,Apr 2020,Lockdown from 25 Mar 2020,6.1719,8.2212,2.0493,0.0907,-25.1816,0.0,78.3796,Yes
+UPI123Pay for feature phones,Mar 2022,"Launched by RBI Governor, 8 Mar 2022",6.1195,3.6467,-2.4728,0.0003,3.7623,0.3187,85.874,Yes
+UPI Lite and RuPay credit cards on UPI,Sep 2022,"NPCI press release, Sep 2022",5.0678,3.7636,-1.3042,0.0,-2.582,0.1371,65.4263,Yes

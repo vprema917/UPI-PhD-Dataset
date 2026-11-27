@@ -1,0 +1,10 @@
+Type,File / sheet,Description,Period,Source,Rows
+Input data,npci_ecosystem_monthly_2020_2026.csv,"P2P / P2M split and remitter / beneficiary approval, business decline and technical decline",Jan 2020 – Mar 2026,NPCI – UPI Ecosystem Statistics,75
+Input data,npci_mcc_top20_monthly_2022_2026.csv,Volume and value of the top 20 Merchant Category Codes,Apr 2022 – Mar 2026,NPCI – Merchant Category Classification,805
+Input data,npci_chargebacks_monthly_2021_2026.csv,"UPI chargebacks (disputes): received, contested, accepted",Mar 2021 – Mar 2026,NPCI – UPI Chargeback Statistics,61
+Result,obj3_merchant_categories.csv,Output of obj3_p2m_pricing.py,,Computed in Python from the input data,15
+Result,obj3_odpm_index_monthly.csv,Output of obj3_p2m_pricing.py,,Computed in Python from the input data,61
+Result,obj3_ols_p2m_growth_on_reliability.csv,Output of obj3_p2m_pricing.py,,Computed in Python from the input data,4
+Result,obj3_p2m_share_march_each_year.csv,Output of obj3_p2m_pricing.py,,Computed in Python from the input data,6
+Result,obj3_rf_driver_importance.csv,Output of obj3_p2m_pricing.py,,Computed in Python from the input data,9
+Result,obj3_rf_performance.csv,Output of obj3_p2m_pricing.py,,Computed in Python from the input data,5

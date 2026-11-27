@@ -1,0 +1,10 @@
+Type,File / sheet,Description,Period,Source,Rows
+Input data,npci_chargebacks_monthly_2021_2026.csv,"UPI chargebacks (disputes): received, contested, accepted",Mar 2021 – Mar 2026,NPCI – UPI Chargeback Statistics,61
+Input data,npci_chargebacks_by_bank_FY2025-26.csv,Chargebacks received and accepted by bank,FY2025-26,NPCI – UPI Chargeback Statistics (bank-wise),26
+Input data,loksabha_upi_frauds_FY2022_2026.csv,UPI fraud cases and amount,FY2021-22 – FY2025-26 (Apr–Nov),"Lok Sabha USQ 2481, Ministry of Finance, 15 Dec 2025",5
+Result,obj4_block_headers.csv,Output of obj4_blockchain_framework.py,,Computed in Python from the input data,13
+Result,obj4_contested_share_test.csv,Output of obj4_blockchain_framework.py,,Computed in Python from the input data,1
+Result,obj4_dispute_fraud_problem_size.csv,Output of obj4_blockchain_framework.py,,Computed in Python from the input data,7
+Result,obj4_dispute_rate_test.csv,Output of obj4_blockchain_framework.py,,Computed in Python from the input data,1
+Result,obj4_ledger_integrity_test.csv,Output of obj4_blockchain_framework.py,,Computed in Python from the input data,10
+Result,obj4_smart_contract_design.csv,Output of obj4_blockchain_framework.py,,Computed in Python from the input data,5

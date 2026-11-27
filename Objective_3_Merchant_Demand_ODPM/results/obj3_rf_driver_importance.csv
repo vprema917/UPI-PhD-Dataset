@@ -1,0 +1,10 @@
+Driver,Importance
+dy_lag12,0.3578
+dy_lag1,0.2006
+Chargebacks per lakh txns,0.0997
+month,0.0968
+log_ticket,0.0761
+Remitter TD %,0.05
+Remitter BD %,0.0446
+seg,0.0421
+Remitter approved %,0.0322

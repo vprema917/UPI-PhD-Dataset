@@ -1,0 +1,806 @@
+Month,MCC,Volume (Mn),Value (Cr),Category
+2022-04-01,TOTAL_P2M,2263.2,177376.0,Total P2M
+2022-04-01,5411,241.0,11892.0,Groceries and supermarkets
+2022-04-01,5814,20.6,525.0,Fast food restaurants
+2022-04-01,5812,37.7,1035.0,Eating places and restaurants
+2022-04-01,4814,213.5,4455.0,Telecommunication services
+2022-04-01,5541,54.3,4428.0,Service stations
+2022-04-01,5912,14.9,866.0,Drug stores and pharmacies
+2022-04-01,7322,37.2,32413.0,Debt collection agencies
+2022-04-01,9399,12.4,1854.0,Government services n.e.c.
+2022-04-01,4900,36.5,4380.0,"Utilities (electric, gas, water)"
+2022-05-01,TOTAL_P2M,2546.7,214366.0,Total P2M
+2022-05-01,5411,333.2,15692.0,Groceries and supermarkets
+2022-05-01,5814,48.5,1006.0,Fast food restaurants
+2022-05-01,5812,138.1,3152.0,Eating places and restaurants
+2022-05-01,4814,268.7,5520.0,Telecommunication services
+2022-05-01,5541,100.7,7544.0,Service stations
+2022-05-01,5462,28.0,532.0,Bakeries
+2022-05-01,5912,34.9,1593.0,Drug stores and pharmacies
+2022-05-01,5451,17.7,567.0,Dairies
+2022-05-01,7322,43.0,38703.0,Debt collection agencies
+2022-05-01,9399,16.5,2223.0,Government services n.e.c.
+2022-05-01,4900,47.7,6274.0,"Utilities (electric, gas, water)"
+2022-06-01,TOTAL_P2M,2560.1,213972.0,Total P2M
+2022-06-01,5411,392.9,18310.0,Groceries and supermarkets
+2022-06-01,5814,65.1,1152.0,Fast food restaurants
+2022-06-01,5812,215.4,4644.0,Eating places and restaurants
+2022-06-01,4814,305.5,6420.0,Telecommunication services
+2022-06-01,5541,141.2,10513.0,Service stations
+2022-06-01,5462,45.0,773.0,Bakeries
+2022-06-01,5912,50.6,2168.0,Drug stores and pharmacies
+2022-06-01,5451,25.7,655.0,Dairies
+2022-06-01,7322,41.8,39530.0,Debt collection agencies
+2022-06-01,9399,18.0,2490.0,Government services n.e.c.
+2022-06-01,4900,47.6,6775.0,"Utilities (electric, gas, water)"
+2022-07-01,TOTAL_P2M,2999.3,230726.0,Total P2M
+2022-07-01,5411,486.6,21113.0,Groceries and supermarkets
+2022-07-01,5814,92.1,1479.0,Fast food restaurants
+2022-07-01,5812,274.6,5347.0,Eating places and restaurants
+2022-07-01,4814,335.6,6754.0,Telecommunication services
+2022-07-01,5541,149.0,10299.0,Service stations
+2022-07-01,5462,58.1,909.0,Bakeries
+2022-07-01,5912,65.6,2620.0,Drug stores and pharmacies
+2022-07-01,5451,32.1,730.0,Dairies
+2022-07-01,7322,46.3,44567.0,Debt collection agencies
+2022-07-01,9399,19.6,2916.0,Government services n.e.c.
+2022-07-01,4900,41.5,6272.0,"Utilities (electric, gas, water)"
+2022-08-01,TOTAL_P2M,3290.4,239422.0,Total P2M
+2022-08-01,5411,502.1,20708.0,Groceries and supermarkets
+2022-08-01,5814,117.4,1617.0,Fast food restaurants
+2022-08-01,5812,323.3,5970.0,Eating places and restaurants
+2022-08-01,4814,363.6,7209.0,Telecommunication services
+2022-08-01,5541,161.8,10676.0,Service stations
+2022-08-01,5462,65.5,1017.0,Bakeries
+2022-08-01,5912,74.4,2913.0,Drug stores and pharmacies
+2022-08-01,5451,37.2,838.0,Dairies
+2022-08-01,7322,48.2,44519.0,Debt collection agencies
+2022-08-01,9399,18.7,2536.0,Government services n.e.c.
+2022-08-01,4900,46.2,6700.0,"Utilities (electric, gas, water)"
+2022-09-01,TOTAL_P2M,3547.2,254389.0,Total P2M
+2022-09-01,5411,469.8,17810.0,Groceries and supermarkets
+2022-09-01,5814,145.5,1758.0,Fast food restaurants
+2022-09-01,5812,385.4,6684.0,Eating places and restaurants
+2022-09-01,4814,400.8,7839.0,Telecommunication services
+2022-09-01,5541,168.9,10944.0,Service stations
+2022-09-01,5462,73.8,1088.0,Bakeries
+2022-09-01,5912,81.2,3155.0,Drug stores and pharmacies
+2022-09-01,5451,44.2,910.0,Dairies
+2022-09-01,7322,49.9,46043.0,Debt collection agencies
+2022-09-01,9399,20.3,2473.0,Government services n.e.c.
+2022-09-01,4900,61.7,8823.0,"Utilities (electric, gas, water)"
+2022-09-01,5422,17.3,583.0,Freezer and locker meat provisioners
+2022-10-01,TOTAL_P2M,3868.8,282710.0,Total P2M
+2022-10-01,5411,491.0,20151.0,Groceries and supermarkets
+2022-10-01,5814,159.2,2009.0,Fast food restaurants
+2022-10-01,5812,419.6,8178.0,Eating places and restaurants
+2022-10-01,4814,442.8,8553.0,Telecommunication services
+2022-10-01,5541,184.2,12433.0,Service stations
+2022-10-01,5462,78.0,1303.0,Bakeries
+2022-10-01,5912,88.5,3394.0,Drug stores and pharmacies
+2022-10-01,5451,45.5,1060.0,Dairies
+2022-10-01,7322,52.7,50383.0,Debt collection agencies
+2022-10-01,9399,22.2,2555.0,Government services n.e.c.
+2022-10-01,4900,66.1,9061.0,"Utilities (electric, gas, water)"
+2022-10-01,5422,20.6,724.0,Freezer and locker meat provisioners
+2022-11-01,TOTAL_P2M,3908.0,268992.0,Total P2M
+2022-11-01,5411,492.5,19523.0,Groceries and supermarkets
+2022-11-01,5814,173.7,1850.0,Fast food restaurants
+2022-11-01,5812,445.7,7661.0,Eating places and restaurants
+2022-11-01,4814,422.5,8301.0,Telecommunication services
+2022-11-01,5541,186.7,12984.0,Service stations
+2022-11-01,5462,81.5,1206.0,Bakeries
+2022-11-01,5912,91.6,3534.0,Drug stores and pharmacies
+2022-11-01,5451,45.3,990.0,Dairies
+2022-11-01,7322,50.6,48322.0,Debt collection agencies
+2022-11-01,9399,24.7,2688.0,Government services n.e.c.
+2022-11-01,4900,66.7,8627.0,"Utilities (electric, gas, water)"
+2022-11-01,5422,22.7,745.0,Freezer and locker meat provisioners
+2022-12-01,TOTAL_P2M,4227.3,290307.0,Total P2M
+2022-12-01,5411,533.7,21469.0,Groceries and supermarkets
+2022-12-01,5814,198.6,2254.0,Fast food restaurants
+2022-12-01,5812,483.3,8477.0,Eating places and restaurants
+2022-12-01,4814,459.6,8991.0,Telecommunication services
+2022-12-01,5541,200.2,14013.0,Service stations
+2022-12-01,5462,90.8,1445.0,Bakeries
+2022-12-01,5912,98.7,3785.0,Drug stores and pharmacies
+2022-12-01,5451,48.6,1092.0,Dairies
+2022-12-01,7322,57.0,52006.0,Debt collection agencies
+2022-12-01,9399,26.2,2920.0,Government services n.e.c.
+2022-12-01,4900,69.0,8272.0,"Utilities (electric, gas, water)"
+2022-12-01,5422,25.7,874.0,Freezer and locker meat provisioners
+2023-01-01,TOTAL_P2M,4410.9,300946.0,Total P2M
+2023-01-01,5411,564.0,22344.0,Groceries and supermarkets
+2023-01-01,5814,220.8,2762.0,Fast food restaurants
+2023-01-01,5812,491.5,8375.0,Eating places and restaurants
+2023-01-01,4814,482.4,9364.0,Telecommunication services
+2023-01-01,5541,204.8,14052.0,Service stations
+2023-01-01,5462,90.9,1373.0,Bakeries
+2023-01-01,5912,102.6,3884.0,Drug stores and pharmacies
+2023-01-01,5451,50.0,1137.0,Dairies
+2023-01-01,7322,64.9,56683.0,Debt collection agencies
+2023-01-01,9399,27.4,3057.0,Government services n.e.c.
+2023-01-01,4900,69.4,8020.0,"Utilities (electric, gas, water)"
+2023-01-01,5422,28.4,948.0,Freezer and locker meat provisioners
+2023-02-01,TOTAL_P2M,4153.2,279012.0,Total P2M
+2023-02-01,5411,756.9,24910.0,Groceries and supermarkets
+2023-02-01,5814,249.2,3154.0,Fast food restaurants
+2023-02-01,5812,502.4,8244.0,Eating places and restaurants
+2023-02-01,4814,412.2,7977.0,Telecommunication services
+2023-02-01,5541,198.7,13745.0,Service stations
+2023-02-01,5462,99.6,1482.0,Bakeries
+2023-02-01,5912,108.4,4048.0,Drug stores and pharmacies
+2023-02-01,5451,58.8,1330.0,Dairies
+2023-02-01,7322,48.5,38625.0,Debt collection agencies
+2023-02-01,9399,26.4,2609.0,Government services n.e.c.
+2023-02-01,5441,22.4,435.0,"Candy, nut and confectionery shops"
+2023-02-01,4900,63.7,7165.0,"Utilities (electric, gas, water)"
+2023-02-01,5422,30.1,964.0,Freezer and locker meat provisioners
+2023-02-01,5331,36.1,2112.0,Variety stores
+2023-03-01,TOTAL_P2M,4826.3,322347.0,Total P2M
+2023-03-01,5411,933.0,28893.0,Groceries and supermarkets
+2023-03-01,5814,273.7,3297.0,Fast food restaurants
+2023-03-01,5812,584.8,9584.0,Eating places and restaurants
+2023-03-01,4814,486.6,9206.0,Telecommunication services
+2023-03-01,5541,230.8,15673.0,Service stations
+2023-03-01,5462,115.2,1640.0,Bakeries
+2023-03-01,5912,121.2,4604.0,Drug stores and pharmacies
+2023-03-01,5451,72.5,1493.0,Dairies
+2023-03-01,7322,56.8,45879.0,Debt collection agencies
+2023-03-01,5262,30.8,2669.0,Online marketplaces
+2023-03-01,9399,26.1,3551.0,Government services n.e.c.
+2023-03-01,5441,28.0,529.0,"Candy, nut and confectionery shops"
+2023-03-01,4900,71.4,8049.0,"Utilities (electric, gas, water)"
+2023-03-01,5422,35.1,1139.0,Freezer and locker meat provisioners
+2023-03-01,5331,46.8,2807.0,Variety stores
+2023-04-01,TOTAL_P2M,5033.2,321328.0,Total P2M
+2023-04-01,5411,949.9,27967.0,Groceries and supermarkets
+2023-04-01,5814,278.1,3487.0,Fast food restaurants
+2023-04-01,5812,619.1,10209.0,Eating places and restaurants
+2023-04-01,4814,497.2,9818.0,Telecommunication services
+2023-04-01,5541,237.7,16450.0,Service stations
+2023-04-01,5462,117.0,1657.0,Bakeries
+2023-04-01,5912,117.1,4430.0,Drug stores and pharmacies
+2023-04-01,5451,79.2,1552.0,Dairies
+2023-04-01,7322,58.0,44818.0,Debt collection agencies
+2023-04-01,5262,40.2,3337.0,Online marketplaces
+2023-04-01,9399,23.5,3297.0,Government services n.e.c.
+2023-04-01,5441,30.9,553.0,"Candy, nut and confectionery shops"
+2023-04-01,4900,64.0,7380.0,"Utilities (electric, gas, water)"
+2023-04-01,5422,36.4,1183.0,Freezer and locker meat provisioners
+2023-04-01,5331,50.5,2986.0,Variety stores
+2023-05-01,TOTAL_P2M,5369.7,344073.0,Total P2M
+2023-05-01,5411,1003.5,29412.0,Groceries and supermarkets
+2023-05-01,5814,300.1,3779.0,Fast food restaurants
+2023-05-01,5812,676.7,11174.0,Eating places and restaurants
+2023-05-01,4814,526.1,10499.0,Telecommunication services
+2023-05-01,5541,263.2,18013.0,Service stations
+2023-05-01,5462,128.5,1843.0,Bakeries
+2023-05-01,5912,119.2,4644.0,Drug stores and pharmacies
+2023-05-01,5451,83.8,1630.0,Dairies
+2023-05-01,7322,59.9,45480.0,Debt collection agencies
+2023-05-01,5262,48.2,4409.0,Online marketplaces
+2023-05-01,9399,24.6,3259.0,Government services n.e.c.
+2023-05-01,5441,35.5,636.0,"Candy, nut and confectionery shops"
+2023-05-01,4900,75.8,9236.0,"Utilities (electric, gas, water)"
+2023-05-01,5422,37.5,1236.0,Freezer and locker meat provisioners
+2023-05-01,5331,52.2,3060.0,Variety stores
+2023-06-01,TOTAL_P2M,5363.6,350042.0,Total P2M
+2023-06-01,5411,1012.3,28978.0,Groceries and supermarkets
+2023-06-01,5814,319.3,4113.0,Fast food restaurants
+2023-06-01,5812,683.7,11239.0,Eating places and restaurants
+2023-06-01,4814,500.4,10596.0,Telecommunication services
+2023-06-01,5541,269.8,18073.0,Service stations
+2023-06-01,5462,131.7,1855.0,Bakeries
+2023-06-01,5912,125.4,4864.0,Drug stores and pharmacies
+2023-06-01,5451,85.3,1622.0,Dairies
+2023-06-01,7322,62.4,48094.0,Debt collection agencies
+2023-06-01,5262,31.8,3068.0,Online marketplaces
+2023-06-01,9399,28.4,3868.0,Government services n.e.c.
+2023-06-01,5441,37.8,658.0,"Candy, nut and confectionery shops"
+2023-06-01,4900,82.2,10655.0,"Utilities (electric, gas, water)"
+2023-06-01,5422,41.6,1409.0,Freezer and locker meat provisioners
+2023-06-01,5331,51.7,2883.0,Variety stores
+2023-07-01,TOTAL_P2M,5780.2,385247.0,Total P2M
+2023-07-01,5411,1105.5,31149.0,Groceries and supermarkets
+2023-07-01,5814,363.0,4630.0,Fast food restaurants
+2023-07-01,5812,704.9,11400.0,Eating places and restaurants
+2023-07-01,4814,536.9,11090.0,Telecommunication services
+2023-07-01,5541,285.6,17959.0,Service stations
+2023-07-01,5462,131.9,1902.0,Bakeries
+2023-07-01,5993,35.7,274.0,Cigar shops and stands
+2023-07-01,5912,149.4,5596.0,Drug stores and pharmacies
+2023-07-01,5451,80.7,1569.0,Dairies
+2023-07-01,7322,66.4,55028.0,Debt collection agencies
+2023-07-01,5262,29.4,2948.0,Online marketplaces
+2023-07-01,9399,30.2,4844.0,Government services n.e.c.
+2023-07-01,5441,40.0,700.0,"Candy, nut and confectionery shops"
+2023-07-01,4900,92.9,12360.0,"Utilities (electric, gas, water)"
+2023-07-01,5422,39.5,1264.0,Freezer and locker meat provisioners
+2023-07-01,5331,33.6,2030.0,Variety stores
+2023-08-01,TOTAL_P2M,6197.2,397441.0,Total P2M
+2023-08-01,5411,1189.2,32386.0,Groceries and supermarkets
+2023-08-01,5814,400.3,5071.0,Fast food restaurants
+2023-08-01,5812,760.6,12218.0,Eating places and restaurants
+2023-08-01,4814,541.2,11580.0,Telecommunication services
+2023-08-01,5541,303.6,18310.0,Service stations
+2023-08-01,5462,138.8,2014.0,Bakeries
+2023-08-01,5993,43.2,332.0,Cigar shops and stands
+2023-08-01,5912,165.9,6105.0,Drug stores and pharmacies
+2023-08-01,5451,86.0,1732.0,Dairies
+2023-08-01,7322,68.2,57104.0,Debt collection agencies
+2023-08-01,9399,34.9,4213.0,Government services n.e.c.
+2023-08-01,5441,45.7,838.0,"Candy, nut and confectionery shops"
+2023-08-01,4900,90.8,11660.0,"Utilities (electric, gas, water)"
+2023-08-01,5422,37.2,1168.0,Freezer and locker meat provisioners
+2023-09-01,TOTAL_P2M,6181.6,396216.0,Total P2M
+2023-09-01,5411,1189.4,31925.0,Groceries and supermarkets
+2023-09-01,5814,399.1,5025.0,Fast food restaurants
+2023-09-01,5812,758.5,12014.0,Eating places and restaurants
+2023-09-01,4814,536.6,11858.0,Telecommunication services
+2023-09-01,5541,303.4,18058.0,Service stations
+2023-09-01,5462,135.0,1931.0,Bakeries
+2023-09-01,5993,42.8,326.0,Cigar shops and stands
+2023-09-01,5912,164.8,6236.0,Drug stores and pharmacies
+2023-09-01,5451,84.1,1723.0,Dairies
+2023-09-01,7322,67.4,55047.0,Debt collection agencies
+2023-09-01,9399,33.5,4099.0,Government services n.e.c.
+2023-09-01,5441,44.9,811.0,"Candy, nut and confectionery shops"
+2023-09-01,4900,88.9,11262.0,"Utilities (electric, gas, water)"
+2023-09-01,5422,41.9,1351.0,Freezer and locker meat provisioners
+2023-10-01,TOTAL_P2M,6719.4,442181.0,Total P2M
+2023-10-01,5411,1288.5,34202.0,Groceries and supermarkets
+2023-10-01,5814,444.5,5571.0,Fast food restaurants
+2023-10-01,5812,818.4,12897.0,Eating places and restaurants
+2023-10-01,4814,536.6,12032.0,Telecommunication services
+2023-10-01,5541,327.2,20242.0,Service stations
+2023-10-01,5462,144.5,2069.0,Bakeries
+2023-10-01,5993,45.3,351.0,Cigar shops and stands
+2023-10-01,5912,178.4,6619.0,Drug stores and pharmacies
+2023-10-01,5451,91.8,1898.0,Dairies
+2023-10-01,7322,70.0,58951.0,Debt collection agencies
+2023-10-01,5262,36.8,4096.0,Online marketplaces
+2023-10-01,9399,33.8,3991.0,Government services n.e.c.
+2023-10-01,5441,50.1,917.0,"Candy, nut and confectionery shops"
+2023-10-01,4900,95.8,11949.0,"Utilities (electric, gas, water)"
+2023-10-01,5422,46.7,1533.0,Freezer and locker meat provisioners
+2023-11-01,TOTAL_P2M,6585.8,446874.0,Total P2M
+2023-11-01,5411,1267.0,36180.0,Groceries and supermarkets
+2023-11-01,5814,564.4,7223.0,Fast food restaurants
+2023-11-01,5812,647.8,11832.0,Eating places and restaurants
+2023-11-01,4814,549.3,12456.0,Telecommunication services
+2023-11-01,5541,326.2,20710.0,Service stations
+2023-11-01,5462,139.5,2199.0,Bakeries
+2023-11-01,5993,43.4,352.0,Cigar shops and stands
+2023-11-01,5912,166.9,6397.0,Drug stores and pharmacies
+2023-11-01,5451,80.0,1935.0,Dairies
+2023-11-01,7322,69.2,58929.0,Debt collection agencies
+2023-11-01,5921,32.3,1356.0,"Package shops beer, wine and liquor"
+2023-11-01,9399,34.8,4017.0,Government services n.e.c.
+2023-11-01,5441,48.4,1130.0,"Candy, nut and confectionery shops"
+2023-11-01,4900,94.2,11144.0,"Utilities (electric, gas, water)"
+2023-11-01,5422,46.7,1490.0,Freezer and locker meat provisioners
+2023-11-01,5651,33.3,2927.0,Family clothing shops
+2023-12-01,TOTAL_P2M,7265.4,475253.0,Total P2M
+2023-12-01,5411,1424.6,37752.0,Groceries and supermarkets
+2023-12-01,5814,653.4,8128.0,Fast food restaurants
+2023-12-01,5812,698.1,12030.0,Eating places and restaurants
+2023-12-01,4814,600.9,14269.0,Telecommunication services
+2023-12-01,5541,344.3,22251.0,Service stations
+2023-12-01,5462,154.9,2386.0,Bakeries
+2023-12-01,5912,177.3,6703.0,Drug stores and pharmacies
+2023-12-01,5451,86.8,1973.0,Dairies
+2023-12-01,7322,71.6,59870.0,Debt collection agencies
+2023-12-01,5921,41.2,1772.0,"Package shops beer, wine and liquor"
+2023-12-01,9399,43.8,4983.0,Government services n.e.c.
+2023-12-01,5441,50.8,1035.0,"Candy, nut and confectionery shops"
+2023-12-01,4900,96.2,10077.0,"Utilities (electric, gas, water)"
+2023-12-01,5422,56.9,1806.0,Freezer and locker meat provisioners
+2024-01-01,TOTAL_P2M,7449.9,500760.0,Total P2M
+2024-01-01,5411,1480.2,38445.0,Groceries and supermarkets
+2024-01-01,5814,701.1,8762.0,Fast food restaurants
+2024-01-01,5812,694.8,11761.0,Eating places and restaurants
+2024-01-01,4814,613.9,14435.0,Telecommunication services
+2024-01-01,5541,337.7,21988.0,Service stations
+2024-01-01,5462,152.3,2221.0,Bakeries
+2024-01-01,5912,176.2,6649.0,Drug stores and pharmacies
+2024-01-01,5451,88.7,2031.0,Dairies
+2024-01-01,7322,74.3,60916.0,Debt collection agencies
+2024-01-01,5921,43.3,1853.0,"Package shops beer, wine and liquor"
+2024-01-01,9399,46.8,5163.0,Government services n.e.c.
+2024-01-01,5441,53.4,1010.0,"Candy, nut and confectionery shops"
+2024-01-01,4900,106.3,10140.0,"Utilities (electric, gas, water)"
+2024-01-01,5422,57.4,1809.0,Freezer and locker meat provisioners
+2024-02-01,TOTAL_P2M,7360.0,479346.0,Total P2M
+2024-02-01,5411,1440.3,36600.0,Groceries and supermarkets
+2024-02-01,5814,743.2,8939.0,Fast food restaurants
+2024-02-01,5812,691.4,11157.0,Eating places and restaurants
+2024-02-01,4814,582.3,13424.0,Telecommunication services
+2024-02-01,5541,347.9,22160.0,Service stations
+2024-02-01,5462,156.8,2201.0,Bakeries
+2024-02-01,5993,52.1,384.0,Cigar shops and stands
+2024-02-01,5912,180.6,6723.0,Drug stores and pharmacies
+2024-02-01,5451,95.2,2201.0,Dairies
+2024-02-01,7322,74.4,60930.0,Debt collection agencies
+2024-02-01,5921,48.6,2031.0,"Package shops beer, wine and liquor"
+2024-02-01,9399,45.5,4941.0,Government services n.e.c.
+2024-02-01,5441,58.3,1051.0,"Candy, nut and confectionery shops"
+2024-02-01,4900,109.5,10481.0,"Utilities (electric, gas, water)"
+2024-02-01,5422,56.1,1768.0,Freezer and locker meat provisioners
+2024-02-01,5331,33.8,1952.0,Variety stores
+2024-03-01,TOTAL_P2M,8296.0,518227.0,Total P2M
+2024-03-01,5411,1799.4,44040.0,Groceries and supermarkets
+2024-03-01,5814,820.4,10186.0,Fast food restaurants
+2024-03-01,5812,737.4,12171.0,Eating places and restaurants
+2024-03-01,4814,673.7,16198.0,Telecommunication services
+2024-03-01,5541,388.3,24405.0,Service stations
+2024-03-01,5462,175.9,2490.0,Bakeries
+2024-03-01,5993,59.0,441.0,Cigar shops and stands
+2024-03-01,5912,189.8,7255.0,Drug stores and pharmacies
+2024-03-01,5451,116.5,2580.0,Dairies
+2024-03-01,7322,85.9,67179.0,Debt collection agencies
+2024-03-01,5921,59.8,2554.0,"Package shops beer, wine and liquor"
+2024-03-01,9399,49.6,6064.0,Government services n.e.c.
+2024-03-01,5441,71.5,1238.0,"Candy, nut and confectionery shops"
+2024-03-01,4900,117.0,11085.0,"Utilities (electric, gas, water)"
+2024-03-01,5422,64.9,2092.0,Freezer and locker meat provisioners
+2024-03-01,5331,41.0,2322.0,Variety stores
+2024-04-01,TOTAL_P2M,8307.5,530944.0,Total P2M
+2024-04-01,5411,1880.4,46115.0,Groceries and supermarkets
+2024-04-01,5814,814.2,10437.0,Fast food restaurants
+2024-04-01,5812,730.3,11861.0,Eating places and restaurants
+2024-04-01,4814,659.3,15116.0,Telecommunication services
+2024-04-01,5541,392.0,24998.0,Service stations
+2024-04-01,5462,175.4,2464.0,Bakeries
+2024-04-01,5993,58.3,449.0,Cigar shops and stands
+2024-04-01,5912,179.1,6972.0,Drug stores and pharmacies
+2024-04-01,5451,122.0,2712.0,Dairies
+2024-04-01,5412,20.9,550.0,Purchase of digital gold
+2024-04-01,7322,88.0,64240.0,Debt collection agencies
+2024-04-01,5921,57.5,2425.0,"Package shops beer, wine and liquor"
+2024-04-01,5262,47.5,4350.0,Online marketplaces
+2024-04-01,9399,47.9,5626.0,Government services n.e.c.
+2024-04-01,5441,73.4,1210.0,"Candy, nut and confectionery shops"
+2024-04-01,4900,114.3,11861.0,"Utilities (electric, gas, water)"
+2024-04-01,5422,56.7,1969.0,Freezer and locker meat provisioners
+2024-04-01,5331,41.1,2436.0,Variety stores
+2024-04-01,5651,40.2,3611.0,Family clothing shops
+2024-05-01,TOTAL_P2M,8804.8,556702.0,Total P2M
+2024-05-01,5411,2023.7,47667.0,Groceries and supermarkets
+2024-05-01,5814,903.6,11510.0,Fast food restaurants
+2024-05-01,5812,815.0,13900.0,Eating places and restaurants
+2024-05-01,4814,636.3,15213.0,Telecommunication services
+2024-05-01,5541,415.1,26597.0,Service stations
+2024-05-01,5462,190.1,2712.0,Bakeries
+2024-05-01,5993,62.6,472.0,Cigar shops and stands
+2024-05-01,5912,188.1,7569.0,Drug stores and pharmacies
+2024-05-01,5451,133.6,2890.0,Dairies
+2024-05-01,7322,95.3,66072.0,Debt collection agencies
+2024-05-01,5921,64.5,2822.0,"Package shops beer, wine and liquor"
+2024-05-01,5262,58.4,5263.0,Online marketplaces
+2024-05-01,9399,51.9,5533.0,Government services n.e.c.
+2024-05-01,5441,80.6,1294.0,"Candy, nut and confectionery shops"
+2024-05-01,4900,133.7,15981.0,"Utilities (electric, gas, water)"
+2024-05-01,5422,67.1,2289.0,Freezer and locker meat provisioners
+2024-05-01,5331,45.7,2631.0,Variety stores
+2024-06-01,TOTAL_P2M,8720.8,559939.0,Total P2M
+2024-06-01,5411,1909.3,46061.0,Groceries and supermarkets
+2024-06-01,5814,896.3,11307.0,Fast food restaurants
+2024-06-01,5812,786.3,13059.0,Eating places and restaurants
+2024-06-01,4814,749.3,15298.0,Telecommunication services
+2024-06-01,5541,427.7,26728.0,Service stations
+2024-06-01,5462,189.5,2711.0,Bakeries
+2024-06-01,5993,63.2,476.0,Cigar shops and stands
+2024-06-01,5912,190.9,7532.0,Drug stores and pharmacies
+2024-06-01,5451,128.0,2792.0,Dairies
+2024-06-01,7322,97.0,68245.0,Debt collection agencies
+2024-06-01,5921,67.4,2893.0,"Package shops beer, wine and liquor"
+2024-06-01,5262,57.2,5167.0,Online marketplaces
+2024-06-01,9399,49.3,5653.0,Government services n.e.c.
+2024-06-01,5441,78.2,1307.0,"Candy, nut and confectionery shops"
+2024-06-01,4900,147.9,19381.0,"Utilities (electric, gas, water)"
+2024-06-01,5422,70.3,2385.0,Freezer and locker meat provisioners
+2024-06-01,5331,47.4,2650.0,Variety stores
+2024-07-01,TOTAL_P2M,8999.6,592922.0,Total P2M
+2024-07-01,5411,1957.3,45998.0,Groceries and supermarkets
+2024-07-01,5814,927.4,11238.0,Fast food restaurants
+2024-07-01,5812,816.1,13051.0,Eating places and restaurants
+2024-07-01,4814,769.3,17373.0,Telecommunication services
+2024-07-01,5541,447.7,26389.0,Service stations
+2024-07-01,5462,196.3,2776.0,Bakeries
+2024-07-01,5993,66.4,494.0,Cigar shops and stands
+2024-07-01,5912,215.9,8381.0,Drug stores and pharmacies
+2024-07-01,5451,126.6,2997.0,Dairies
+2024-07-01,7322,106.9,76285.0,Debt collection agencies
+2024-07-01,5921,68.5,2844.0,"Package shops beer, wine and liquor"
+2024-07-01,5262,65.6,6327.0,Online marketplaces
+2024-07-01,9399,61.2,8595.0,Government services n.e.c.
+2024-07-01,5441,76.7,1328.0,"Candy, nut and confectionery shops"
+2024-07-01,4900,152.0,20875.0,"Utilities (electric, gas, water)"
+2024-07-01,5422,69.3,2216.0,Freezer and locker meat provisioners
+2024-07-01,5331,48.0,2573.0,Variety stores
+2024-08-01,TOTAL_P2M,9337.3,576144.0,Total P2M
+2024-08-01,5411,2092.7,48088.0,Groceries and supermarkets
+2024-08-01,5814,978.5,11828.0,Fast food restaurants
+2024-08-01,5812,876.9,14336.0,Eating places and restaurants
+2024-08-01,4814,789.2,17228.0,Telecommunication services
+2024-08-01,5541,465.6,26072.0,Service stations
+2024-08-01,5462,210.4,3041.0,Bakeries
+2024-08-01,5993,70.3,519.0,Cigar shops and stands
+2024-08-01,5912,233.6,8988.0,Drug stores and pharmacies
+2024-08-01,5451,134.4,3398.0,Dairies
+2024-08-01,7322,104.7,69346.0,Debt collection agencies
+2024-08-01,5921,70.3,2943.0,"Package shops beer, wine and liquor"
+2024-08-01,5262,60.2,5061.0,Online marketplaces
+2024-08-01,9399,58.9,6273.0,Government services n.e.c.
+2024-08-01,5441,83.7,1570.0,"Candy, nut and confectionery shops"
+2024-08-01,4900,157.6,19756.0,"Utilities (electric, gas, water)"
+2024-08-01,5422,65.0,2026.0,Freezer and locker meat provisioners
+2024-08-01,5331,49.5,2571.0,Variety stores
+2024-09-01,TOTAL_P2M,9352.9,566053.0,Total P2M
+2024-09-01,5411,2132.3,48519.0,Groceries and supermarkets
+2024-09-01,5814,991.4,11637.0,Fast food restaurants
+2024-09-01,5812,886.7,14245.0,Eating places and restaurants
+2024-09-01,4814,760.5,17283.0,Telecommunication services
+2024-09-01,5541,461.5,25725.0,Service stations
+2024-09-01,5462,208.0,2976.0,Bakeries
+2024-09-01,5993,134.6,860.0,Cigar shops and stands
+2024-09-01,5912,235.8,9066.0,Drug stores and pharmacies
+2024-09-01,5451,134.5,3304.0,Dairies
+2024-09-01,7322,103.6,66776.0,Debt collection agencies
+2024-09-01,5921,73.8,3071.0,"Package shops beer, wine and liquor"
+2024-09-01,5262,67.0,6128.0,Online marketplaces
+2024-09-01,9399,61.1,6308.0,Government services n.e.c.
+2024-09-01,5441,81.0,1445.0,"Candy, nut and confectionery shops"
+2024-09-01,4900,162.6,19466.0,"Utilities (electric, gas, water)"
+2024-09-01,5422,75.0,2353.0,Freezer and locker meat provisioners
+2024-09-01,5331,51.4,2670.0,Variety stores
+2024-10-01,TOTAL_P2M,10303.2,667948.0,Total P2M
+2024-10-01,5411,2366.1,58099.0,Groceries and supermarkets
+2024-10-01,5814,1075.2,13451.0,Fast food restaurants
+2024-10-01,5812,969.0,16393.0,Eating places and restaurants
+2024-10-01,4814,775.0,17955.0,Telecommunication services
+2024-10-01,5541,509.4,29699.0,Service stations
+2024-10-01,5462,221.9,3509.0,Bakeries
+2024-10-01,5993,244.0,1547.0,Cigar shops and stands
+2024-10-01,5912,244.7,9423.0,Drug stores and pharmacies
+2024-10-01,5451,146.0,3766.0,Dairies
+2024-10-01,7322,112.5,73784.0,Debt collection agencies
+2024-10-01,5921,79.5,3420.0,"Package shops beer, wine and liquor"
+2024-10-01,5262,78.2,6564.0,Online marketplaces
+2024-10-01,9399,70.7,6799.0,Government services n.e.c.
+2024-10-01,5441,92.0,1942.0,"Candy, nut and confectionery shops"
+2024-10-01,4900,172.1,20277.0,"Utilities (electric, gas, water)"
+2024-10-01,5422,75.8,2517.0,Freezer and locker meat provisioners
+2024-10-01,5331,56.5,3221.0,Variety stores
+2024-10-01,5651,49.3,4809.0,Family clothing shops
+2024-11-01,TOTAL_P2M,9648.9,599177.0,Total P2M
+2024-11-01,5411,2184.8,51778.0,Groceries and supermarkets
+2024-11-01,5814,1014.9,12425.0,Fast food restaurants
+2024-11-01,5812,911.0,15303.0,Eating places and restaurants
+2024-11-01,4814,751.7,17493.0,Telecommunication services
+2024-11-01,5541,489.9,29857.0,Service stations
+2024-11-01,5462,209.0,3135.0,Bakeries
+2024-11-01,5993,227.6,1417.0,Cigar shops and stands
+2024-11-01,5912,237.3,9269.0,Drug stores and pharmacies
+2024-11-01,5451,126.8,3467.0,Dairies
+2024-11-01,7322,108.0,68979.0,Debt collection agencies
+2024-11-01,5921,81.8,3471.0,"Package shops beer, wine and liquor"
+2024-11-01,5262,56.1,4373.0,Online marketplaces
+2024-11-01,9399,62.6,6624.0,Government services n.e.c.
+2024-11-01,5441,76.9,1569.0,"Candy, nut and confectionery shops"
+2024-11-01,4900,155.3,19397.0,"Utilities (electric, gas, water)"
+2024-11-01,5422,78.6,2530.0,Freezer and locker meat provisioners
+2024-11-01,5331,52.5,3138.0,Variety stores
+2024-12-01,TOTAL_P2M,10394.4,632067.0,Total P2M
+2024-12-01,5411,2382.6,56221.0,Groceries and supermarkets
+2024-12-01,5814,1118.7,13665.0,Fast food restaurants
+2024-12-01,5812,992.8,16592.0,Eating places and restaurants
+2024-12-01,4814,800.8,19110.0,Telecommunication services
+2024-12-01,5541,506.5,30718.0,Service stations
+2024-12-01,5462,234.2,3647.0,Bakeries
+2024-12-01,5993,252.0,1561.0,Cigar shops and stands
+2024-12-01,5912,241.6,9574.0,Drug stores and pharmacies
+2024-12-01,5451,136.7,3617.0,Dairies
+2024-12-01,7322,119.3,72499.0,Debt collection agencies
+2024-12-01,5921,92.7,4045.0,"Package shops beer, wine and liquor"
+2024-12-01,5262,62.4,4849.0,Online marketplaces
+2024-12-01,9399,71.0,7718.0,Government services n.e.c.
+2024-12-01,5441,81.8,1606.0,"Candy, nut and confectionery shops"
+2024-12-01,4900,151.3,18157.0,"Utilities (electric, gas, water)"
+2024-12-01,5422,92.4,2995.0,Freezer and locker meat provisioners
+2024-12-01,5331,55.5,3262.0,Variety stores
+2025-01-01,TOTAL_P2M,10569.8,644704.0,Total P2M
+2025-01-01,5411,2421.7,56041.0,Groceries and supermarkets
+2025-01-01,5814,1116.1,13325.0,Fast food restaurants
+2025-01-01,5812,1004.0,16272.0,Eating places and restaurants
+2025-01-01,4814,827.3,19568.0,Telecommunication services
+2025-01-01,5541,511.0,30520.0,Service stations
+2025-01-01,5462,231.4,3439.0,Bakeries
+2025-01-01,5993,259.0,1601.0,Cigar shops and stands
+2025-01-01,5912,246.1,9635.0,Drug stores and pharmacies
+2025-01-01,5451,139.3,3662.0,Dairies
+2025-01-01,5412,50.9,762.0,Purchase of digital gold
+2025-01-01,7322,128.2,75855.0,Debt collection agencies
+2025-01-01,5921,92.0,3929.0,"Package shops beer, wine and liquor"
+2025-01-01,5262,64.8,4965.0,Online marketplaces
+2025-01-01,9399,78.3,8306.0,Government services n.e.c.
+2025-01-01,5441,82.4,1623.0,"Candy, nut and confectionery shops"
+2025-01-01,4900,161.9,17723.0,"Utilities (electric, gas, water)"
+2025-01-01,5422,93.4,3027.0,Freezer and locker meat provisioners
+2025-01-01,5331,57.4,3359.0,Variety stores
+2025-02-01,TOTAL_P2M,10066.7,590084.0,Total P2M
+2025-02-01,5411,2337.3,53192.0,Groceries and supermarkets
+2025-02-01,5814,1048.8,12707.0,Fast food restaurants
+2025-02-01,5812,950.1,14812.0,Eating places and restaurants
+2025-02-01,4814,774.9,17923.0,Telecommunication services
+2025-02-01,5541,494.4,29938.0,Service stations
+2025-02-01,5462,219.3,3183.0,Bakeries
+2025-02-01,5993,244.6,1509.0,Cigar shops and stands
+2025-02-01,5912,235.3,9138.0,Drug stores and pharmacies
+2025-02-01,5451,138.0,3594.0,Dairies
+2025-02-01,5412,53.1,814.0,Purchase of digital gold
+2025-02-01,7322,123.8,76001.0,Debt collection agencies
+2025-02-01,5921,91.1,3887.0,"Package shops beer, wine and liquor"
+2025-02-01,5262,63.8,4527.0,Online marketplaces
+2025-02-01,9399,76.1,7907.0,Government services n.e.c.
+2025-02-01,5441,81.3,1584.0,"Candy, nut and confectionery shops"
+2025-02-01,4900,153.1,16368.0,"Utilities (electric, gas, water)"
+2025-02-01,5422,80.7,2610.0,Freezer and locker meat provisioners
+2025-02-01,5331,58.5,3267.0,Variety stores
+2025-03-01,TOTAL_P2M,11461.1,670411.0,Total P2M
+2025-03-01,5411,2730.2,62000.0,Groceries and supermarkets
+2025-03-01,5814,1127.0,13741.0,Fast food restaurants
+2025-03-01,5812,1059.2,17014.0,Eating places and restaurants
+2025-03-01,4814,896.4,20150.0,Telecommunication services
+2025-03-01,5541,551.5,32535.0,Service stations
+2025-03-01,5462,244.6,3568.0,Bakeries
+2025-03-01,5993,269.0,1725.0,Cigar shops and stands
+2025-03-01,5912,254.9,10265.0,Drug stores and pharmacies
+2025-03-01,5451,169.5,4298.0,Dairies
+2025-03-01,5412,65.0,866.0,Purchase of digital gold
+2025-03-01,7322,139.5,88856.0,Debt collection agencies
+2025-03-01,5921,108.7,4878.0,"Package shops beer, wine and liquor"
+2025-03-01,5262,80.7,5322.0,Online marketplaces
+2025-03-01,9399,91.9,10135.0,Government services n.e.c.
+2025-03-01,5441,98.0,1851.0,"Candy, nut and confectionery shops"
+2025-03-01,4900,166.3,18590.0,"Utilities (electric, gas, water)"
+2025-03-01,5422,98.5,3305.0,Freezer and locker meat provisioners
+2025-03-01,5331,63.8,3640.0,Variety stores
+2025-03-01,5651,52.7,4907.0,Family clothing shops
+2025-04-01,TOTAL_P2M,11353.6,663562.0,Total P2M
+2025-04-01,5411,2699.0,60074.0,Groceries and supermarkets
+2025-04-01,5814,1104.5,13154.0,Fast food restaurants
+2025-04-01,5812,1073.0,17279.0,Eating places and restaurants
+2025-04-01,4814,857.1,19323.0,Telecommunication services
+2025-04-01,5541,552.2,33921.0,Service stations
+2025-04-01,5462,240.6,3541.0,Bakeries
+2025-04-01,5993,271.0,1751.0,Cigar shops and stands
+2025-04-01,5912,239.0,9654.0,Drug stores and pharmacies
+2025-04-01,5451,172.2,4355.0,Dairies
+2025-04-01,5412,68.4,978.0,Purchase of digital gold
+2025-04-01,7322,135.7,80789.0,Debt collection agencies
+2025-04-01,5921,109.0,4682.0,"Package shops beer, wine and liquor"
+2025-04-01,5262,75.8,5171.0,Online marketplaces
+2025-04-01,9399,89.5,8932.0,Government services n.e.c.
+2025-04-01,5441,100.9,1815.0,"Candy, nut and confectionery shops"
+2025-04-01,4900,162.2,18061.0,"Utilities (electric, gas, water)"
+2025-04-01,5422,87.6,2892.0,Freezer and locker meat provisioners
+2025-04-01,5331,60.5,3435.0,Variety stores
+2025-05-01,TOTAL_P2M,11853.7,696625.0,Total P2M
+2025-05-01,5411,2826.1,64484.0,Groceries and supermarkets
+2025-05-01,5814,1160.3,14132.0,Fast food restaurants
+2025-05-01,5812,1133.9,18755.0,Eating places and restaurants
+2025-05-01,4814,879.7,19907.0,Telecommunication services
+2025-05-01,5541,590.6,36593.0,Service stations
+2025-05-01,5462,257.1,3865.0,Bakeries
+2025-05-01,5993,290.9,1889.0,Cigar shops and stands
+2025-05-01,5912,251.9,10306.0,Drug stores and pharmacies
+2025-05-01,5451,172.6,4453.0,Dairies
+2025-05-01,5412,79.4,983.0,Purchase of digital gold
+2025-05-01,7322,145.5,90133.0,Debt collection agencies
+2025-05-01,5921,141.2,6036.0,"Package shops beer, wine and liquor"
+2025-05-01,5262,91.0,6342.0,Online marketplaces
+2025-05-01,9399,98.2,8822.0,Government services n.e.c.
+2025-05-01,5441,104.4,1926.0,"Candy, nut and confectionery shops"
+2025-05-01,4900,176.1,21702.0,"Utilities (electric, gas, water)"
+2025-05-01,5422,100.9,3361.0,Freezer and locker meat provisioners
+2025-05-01,5331,61.0,3562.0,Variety stores
+2025-05-01,5651,54.9,4901.0,Family clothing shops
+2025-06-01,TOTAL_P2M,11709.4,682872.0,Total P2M
+2025-06-01,5411,2848.1,63308.0,Groceries and supermarkets
+2025-06-01,5814,1144.1,13511.0,Fast food restaurants
+2025-06-01,5812,1102.1,18217.0,Eating places and restaurants
+2025-06-01,4814,844.0,19947.0,Telecommunication services
+2025-06-01,5541,591.2,35910.0,Service stations
+2025-06-01,5462,260.3,3883.0,Bakeries
+2025-06-01,5993,295.0,1830.0,Cigar shops and stands
+2025-06-01,5912,255.7,10355.0,Drug stores and pharmacies
+2025-06-01,5451,169.2,4215.0,Dairies
+2025-06-01,5412,85.5,948.0,Purchase of digital gold
+2025-06-01,7322,146.4,86698.0,Debt collection agencies
+2025-06-01,5921,147.2,6088.0,"Package shops beer, wine and liquor"
+2025-06-01,5262,93.9,6559.0,Online marketplaces
+2025-06-01,9399,102.8,9205.0,Government services n.e.c.
+2025-06-01,5441,103.3,1862.0,"Candy, nut and confectionery shops"
+2025-06-01,4900,171.0,22671.0,"Utilities (electric, gas, water)"
+2025-06-01,5422,101.0,3330.0,Freezer and locker meat provisioners
+2025-06-01,5331,59.2,3216.0,Variety stores
+2025-07-01,TOTAL_P2M,12388.1,734012.0,Total P2M
+2025-07-01,5411,3032.6,64882.0,Groceries and supermarkets
+2025-07-01,5814,1221.5,13794.0,Fast food restaurants
+2025-07-01,5812,1153.4,18213.0,Eating places and restaurants
+2025-07-01,4814,871.9,21629.0,Telecommunication services
+2025-07-01,5541,612.5,35189.0,Service stations
+2025-07-01,5462,261.9,3779.0,Bakeries
+2025-07-01,5993,321.8,1900.0,Cigar shops and stands
+2025-07-01,5912,297.4,11825.0,Drug stores and pharmacies
+2025-07-01,5451,178.3,4373.0,Dairies
+2025-07-01,5412,95.7,1020.0,Purchase of digital gold
+2025-07-01,7322,161.4,93857.0,Debt collection agencies
+2025-07-01,5921,145.6,5920.0,"Package shops beer, wine and liquor"
+2025-07-01,5262,122.0,8054.0,Online marketplaces
+2025-07-01,9399,110.0,11298.0,Government services n.e.c.
+2025-07-01,5441,107.4,1946.0,"Candy, nut and confectionery shops"
+2025-07-01,4900,174.7,23498.0,"Utilities (electric, gas, water)"
+2025-07-01,5422,98.6,3140.0,Freezer and locker meat provisioners
+2025-07-01,5331,60.2,3146.0,Variety stores
+2025-08-01,TOTAL_P2M,12705.2,723797.0,Total P2M
+2025-08-01,5411,3129.4,68116.0,Groceries and supermarkets
+2025-08-01,5814,1263.1,14542.0,Fast food restaurants
+2025-08-01,5812,1182.8,19432.0,Eating places and restaurants
+2025-08-01,4814,865.6,21218.0,Telecommunication services
+2025-08-01,5541,627.0,34547.0,Service stations
+2025-08-01,5462,271.2,4092.0,Bakeries
+2025-08-01,5993,330.1,1947.0,Cigar shops and stands
+2025-08-01,5912,322.5,12581.0,Drug stores and pharmacies
+2025-08-01,5451,179.1,4533.0,Dairies
+2025-08-01,5412,99.8,1184.0,Purchase of digital gold
+2025-08-01,7322,151.5,77007.0,Debt collection agencies
+2025-08-01,5921,149.2,6116.0,"Package shops beer, wine and liquor"
+2025-08-01,5262,122.6,7822.0,Online marketplaces
+2025-08-01,9399,107.8,10590.0,Government services n.e.c.
+2025-08-01,5441,115.1,2227.0,"Candy, nut and confectionery shops"
+2025-08-01,4900,170.9,22368.0,"Utilities (electric, gas, water)"
+2025-08-01,5422,102.2,3207.0,Freezer and locker meat provisioners
+2025-08-01,5331,67.2,3393.0,Variety stores
+2025-09-01,TOTAL_P2M,12367.0,719567.0,Total P2M
+2025-09-01,5411,3126.3,66409.0,Groceries and supermarkets
+2025-09-01,5814,1294.9,14378.0,Fast food restaurants
+2025-09-01,5812,1164.2,18005.0,Eating places and restaurants
+2025-09-01,4814,829.0,20882.0,Telecommunication services
+2025-09-01,5541,619.5,34040.0,Service stations
+2025-09-01,5462,264.5,3839.0,Bakeries
+2025-09-01,5993,340.6,1977.0,Cigar shops and stands
+2025-09-01,5912,321.4,12624.0,Drug stores and pharmacies
+2025-09-01,5451,179.8,4473.0,Dairies
+2025-09-01,5412,103.2,1410.0,Purchase of digital gold
+2025-09-01,7322,133.5,48457.0,Debt collection agencies
+2025-09-01,5921,147.7,6105.0,"Package shops beer, wine and liquor"
+2025-09-01,5262,141.2,10049.0,Online marketplaces
+2025-09-01,9399,105.9,11255.0,Government services n.e.c.
+2025-09-01,5441,111.9,2060.0,"Candy, nut and confectionery shops"
+2025-09-01,4900,160.6,22297.0,"Utilities (electric, gas, water)"
+2025-09-01,5422,98.3,3169.0,Freezer and locker meat provisioners
+2025-09-01,5331,66.4,3547.0,Variety stores
+2025-09-01,5651,57.1,4835.0,Family clothing shops
+2025-10-01,TOTAL_P2M,13027.6,825742.0,Total P2M
+2025-10-01,5411,3273.2,76073.0,Groceries and supermarkets
+2025-10-01,5814,1357.9,16798.0,Fast food restaurants
+2025-10-01,5812,1190.6,20842.0,Eating places and restaurants
+2025-10-01,4814,867.9,22169.0,Telecommunication services
+2025-10-01,5541,657.4,38072.0,Service stations
+2025-10-01,5462,272.1,4460.0,Bakeries
+2025-10-01,5993,349.4,2158.0,Cigar shops and stands
+2025-10-01,5912,325.0,12661.0,Drug stores and pharmacies
+2025-10-01,5451,180.6,5062.0,Dairies
+2025-10-01,5412,116.0,2290.0,Purchase of digital gold
+2025-10-01,7322,142.0,50615.0,Debt collection agencies
+2025-10-01,5921,167.0,7178.0,"Package shops beer, wine and liquor"
+2025-10-01,5262,126.2,8350.0,Online marketplaces
+2025-10-01,9399,105.8,9653.0,Government services n.e.c.
+2025-10-01,5441,121.4,2777.0,"Candy, nut and confectionery shops"
+2025-10-01,4900,157.4,22905.0,"Utilities (electric, gas, water)"
+2025-10-01,5422,114.3,3792.0,Freezer and locker meat provisioners
+2025-10-01,5331,71.7,4056.0,Variety stores
+2025-10-01,5651,72.7,6714.0,Family clothing shops
+2025-11-01,TOTAL_P2M,12840.5,764552.0,Total P2M
+2025-11-01,5411,3223.0,71130.0,Groceries and supermarkets
+2025-11-01,5814,1406.7,16149.0,Fast food restaurants
+2025-11-01,5812,1202.6,19547.0,Eating places and restaurants
+2025-11-01,4814,817.8,21400.0,Telecommunication services
+2025-11-01,5541,657.7,40321.0,Service stations
+2025-11-01,5462,272.1,4071.0,Bakeries
+2025-11-01,5993,354.1,2117.0,Cigar shops and stands
+2025-11-01,5912,322.7,12583.0,Drug stores and pharmacies
+2025-11-01,5451,170.5,4681.0,Dairies
+2025-11-01,5412,123.4,1215.0,Purchase of digital gold
+2025-11-01,7322,145.9,51892.0,Debt collection agencies
+2025-11-01,5921,165.3,6874.0,"Package shops beer, wine and liquor"
+2025-11-01,5262,109.6,7205.0,Online marketplaces
+2025-11-01,9399,108.9,9017.0,Government services n.e.c.
+2025-11-01,5441,109.4,2184.0,"Candy, nut and confectionery shops"
+2025-11-01,4900,156.3,22449.0,"Utilities (electric, gas, water)"
+2025-11-01,5422,120.8,3906.0,Freezer and locker meat provisioners
+2025-11-01,5331,69.0,3693.0,Variety stores
+2025-11-01,5651,72.2,6289.0,Family clothing shops
+2025-12-01,TOTAL_P2M,13482.4,807573.0,Total P2M
+2025-12-01,5411,3358.7,74922.0,Groceries and supermarkets
+2025-12-01,5814,1508.7,17571.0,Fast food restaurants
+2025-12-01,5812,1262.2,21101.0,Eating places and restaurants
+2025-12-01,4814,863.2,22745.0,Telecommunication services
+2025-12-01,5541,661.3,40885.0,Service stations
+2025-12-01,5462,292.9,4639.0,Bakeries
+2025-12-01,5993,373.9,2268.0,Cigar shops and stands
+2025-12-01,5912,333.3,13106.0,Drug stores and pharmacies
+2025-12-01,5451,175.8,4732.0,Dairies
+2025-12-01,5412,183.3,2079.0,Purchase of digital gold
+2025-12-01,7322,176.0,56757.0,Debt collection agencies
+2025-12-01,5921,175.4,7762.0,"Package shops beer, wine and liquor"
+2025-12-01,5262,113.8,7052.0,Online marketplaces
+2025-12-01,9399,120.8,10958.0,Government services n.e.c.
+2025-12-01,5441,115.4,2344.0,"Candy, nut and confectionery shops"
+2025-12-01,4900,160.7,20811.0,"Utilities (electric, gas, water)"
+2025-12-01,5422,129.8,4469.0,Freezer and locker meat provisioners
+2025-12-01,5331,68.8,3558.0,Variety stores
+2025-12-01,5651,74.3,6364.0,Family clothing shops
+2026-01-01,TOTAL_P2M,13608.1,840826.0,Total P2M
+2026-01-01,5411,3419.8,76833.0,Groceries and supermarkets
+2026-01-01,5814,1502.6,17484.0,Fast food restaurants
+2026-01-01,5812,1259.0,21185.0,Eating places and restaurants
+2026-01-01,4814,878.7,22841.0,Telecommunication services
+2026-01-01,5541,658.8,40054.0,Service stations
+2026-01-01,5462,286.9,4405.0,Bakeries
+2026-01-01,5993,380.9,2329.0,Cigar shops and stands
+2026-01-01,5912,324.1,12886.0,Drug stores and pharmacies
+2026-01-01,5451,179.3,4858.0,Dairies
+2026-01-01,5412,219.6,3926.0,Purchase of digital gold
+2026-01-01,7322,189.9,60373.0,Debt collection agencies
+2026-01-01,5921,173.1,7626.0,"Package shops beer, wine and liquor"
+2026-01-01,5262,116.5,7010.0,Online marketplaces
+2026-01-01,9399,122.7,10193.0,Government services n.e.c.
+2026-01-01,5441,120.9,2488.0,"Candy, nut and confectionery shops"
+2026-01-01,4900,161.6,19775.0,"Utilities (electric, gas, water)"
+2026-01-01,5422,130.1,4597.0,Freezer and locker meat provisioners
+2026-01-01,5331,67.8,3556.0,Variety stores
+2026-01-01,5651,87.5,6809.0,Family clothing shops
+2026-02-01,TOTAL_P2M,12795.8,772417.0,Total P2M
+2026-02-01,5411,3283.8,74128.0,Groceries and supermarkets
+2026-02-01,5814,1382.8,15640.0,Fast food restaurants
+2026-02-01,5812,1165.6,19071.0,Eating places and restaurants
+2026-02-01,4814,794.8,20716.0,Telecommunication services
+2026-02-01,5541,634.0,38811.0,Service stations
+2026-02-01,5462,264.9,3928.0,Bakeries
+2026-02-01,5993,362.2,2253.0,Cigar shops and stands
+2026-02-01,5912,294.7,11922.0,Drug stores and pharmacies
+2026-02-01,5451,176.3,4722.0,Dairies
+2026-02-01,5412,222.8,3032.0,Purchase of digital gold
+2026-02-01,7322,168.6,58678.0,Debt collection agencies
+2026-02-01,5921,163.9,7135.0,"Package shops beer, wine and liquor"
+2026-02-01,5262,114.5,6462.0,Online marketplaces
+2026-02-01,9399,119.0,9574.0,Government services n.e.c.
+2026-02-01,5441,116.5,2380.0,"Candy, nut and confectionery shops"
+2026-02-01,4900,155.9,19139.0,"Utilities (electric, gas, water)"
+2026-02-01,5422,117.3,3971.0,Freezer and locker meat provisioners
+2026-02-01,5331,60.8,3225.0,Variety stores
+2026-02-01,5651,75.0,6605.0,Family clothing shops
+2026-03-01,TOTAL_P2M,14180.5,861483.0,Total P2M
+2026-03-01,5411,3751.1,81880.0,Groceries and supermarkets
+2026-03-01,5814,1474.7,17237.0,Fast food restaurants
+2026-03-01,5812,1251.0,20785.0,Eating places and restaurants
+2026-03-01,4814,914.5,23723.0,Telecommunication services
+2026-03-01,5541,674.5,44180.0,Service stations
+2026-03-01,5462,294.7,4259.0,Bakeries
+2026-03-01,5993,395.1,2503.0,Cigar shops and stands
+2026-03-01,5912,302.5,12316.0,Drug stores and pharmacies
+2026-03-01,5451,213.5,5354.0,Dairies
+2026-03-01,5412,254.4,3172.0,Purchase of digital gold
+2026-03-01,7322,181.7,63138.0,Debt collection agencies
+2026-03-01,5921,191.2,8559.0,"Package shops beer, wine and liquor"
+2026-03-01,5262,141.7,7903.0,Online marketplaces
+2026-03-01,9399,135.2,11099.0,Government services n.e.c.
+2026-03-01,5441,141.2,2665.0,"Candy, nut and confectionery shops"
+2026-03-01,4900,153.8,19933.0,"Utilities (electric, gas, water)"
+2026-03-01,5422,128.9,4715.0,Freezer and locker meat provisioners
+2026-03-01,5331,67.0,3426.0,Variety stores
+2026-03-01,5651,88.5,8153.0,Family clothing shops

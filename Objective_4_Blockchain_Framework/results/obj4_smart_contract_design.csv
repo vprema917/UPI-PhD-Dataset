@@ -1,0 +1,6 @@
+Contract,Condition (C),Action (A),Risk addressed
+Merchant registry,Payee QR / VPA is a verified merchant,Release to verified merchant; hold for KYC otherwise,"Fake merchant QR, impersonation"
+AI fraud gate,AI risk score below threshold,Pay = 1; else hold for re-authentication (Pay = 0),"Account takeover, phishing collect requests"
+Escrow,Delivery confirmed before deadline,Release to merchant; automatic refund if not delivered,Merchant non-delivery; refund disputes
+Dispute evidence,Both parties' records on the ledger,Chargeback decided from on-chain evidence,Contested chargebacks (representments)
+Loyalty token,Payment released,Mint 1 point per ₹100,Retention (not a fraud control)

@@ -1,0 +1,6 @@
+Metric,Value
+Training rows,304.0
+Test rows,207.0
+Test R² (monthly growth),0.3478
+Test R² (volume level),0.998
+Test MAPE % (volume level),4.0064

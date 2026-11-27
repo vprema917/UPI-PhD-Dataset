@@ -1,0 +1,9 @@
+Type,File / sheet,Description,Period,Source,Rows
+Input data,npci_upi_monthly_2016_2026.csv,"UPI monthly volume, value and banks live",Apr 2016 – Mar 2026,NPCI – UPI Product Statistics,120
+Result,obj1_break_selection_bic.csv,Output of obj1_growth_phases.py,,Computed in Python from the input data,6
+Result,obj1_cagr.csv,Output of obj1_growth_phases.py,,Computed in Python from the input data,4
+Result,obj1_chow_tests.csv,Output of obj1_growth_phases.py,,Computed in Python from the input data,3
+Result,obj1_demonetisation_months.csv,Output of obj1_growth_phases.py,,Computed in Python from the input data,4
+Result,obj1_fy_growth.csv,Output of obj1_growth_phases.py,,Computed in Python from the input data,10
+Result,obj1_growth_phases.csv,Output of obj1_growth_phases.py,,Computed in Python from the input data,4
+Result,obj1_interrupted_time_series.csv,Output of obj1_growth_phases.py,,Computed in Python from the input data,5

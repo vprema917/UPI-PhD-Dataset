@@ -1,0 +1,55 @@
+Bank,Months,Avg monthly volume (Mn),Approved %,BD %,TD %,Debit reversal success %,Bank type,Cluster,Segment
+State Bank of India,12,5426.192,92.729,6.85,0.421,93.397,Commercial bank,0,Reliable banks
+HDFC Bank Ltd.,12,1573.162,94.683,5.277,0.042,95.501,Commercial bank,0,Reliable banks
+Bank of Baroda,12,1401.922,90.293,9.632,0.076,97.755,Commercial bank,0,Reliable banks
+Union Bank of India,12,1257.935,91.908,7.849,0.241,83.778,Commercial bank,0,Reliable banks
+Punjab National Bank,12,1139.89,90.233,9.476,0.289,92.95,Commercial bank,0,Reliable banks
+Kotak Mahindra Bank,12,1001.65,91.348,8.572,0.079,83.1,Commercial bank,0,Reliable banks
+Canara Bank,12,994.38,92.003,7.671,0.326,83.48,Commercial bank,0,Reliable banks
+Axis Bank Ltd.,12,936.41,94.529,5.439,0.034,95.53,Commercial bank,0,Reliable banks
+ICICI Bank Ltd.,12,736.758,95.748,4.136,0.113,93.973,Commercial bank,0,Reliable banks
+India Post Payments Bank Limited,12,697.672,85.414,14.014,0.573,85.481,Payments bank,2,High business-decline banks
+Indian Bank,12,669.54,91.762,8.078,0.159,76.05,Commercial bank,0,Reliable banks
+Airtel Payments Bank Limited,12,653.17,82.368,17.396,0.238,94.6,Payments bank,2,High business-decline banks
+Bank Of India,12,630.4,91.985,7.014,1.0,75.25,Commercial bank,0,Reliable banks
+Indian Overseas Bank,12,342.99,92.111,7.384,0.505,82.64,Commercial bank,0,Reliable banks
+Central Bank of India,12,322.728,89.84,9.458,0.702,85.082,Commercial bank,0,Reliable banks
+UCO Bank,12,288.094,89.907,9.843,0.252,87.184,Commercial bank,0,Reliable banks
+Federal Bank Ltd.,12,266.97,92.538,7.357,0.105,96.59,Commercial bank,0,Reliable banks
+Fino Payments Bank Ltd.,12,234.46,83.262,15.968,0.77,84.22,Payments bank,2,High business-decline banks
+Bank of Maharashtra,12,224.459,92.874,6.997,0.13,86.294,Commercial bank,0,Reliable banks
+Indusind Bank Ltd.,12,218.9,88.498,11.211,0.288,75.01,Commercial bank,0,Reliable banks
+IDBI Bank Ltd.,12,207.123,93.069,6.589,0.339,81.276,Commercial bank,0,Reliable banks
+Yes Bank Ltd.,12,175.89,91.193,8.702,0.106,84.87,Commercial bank,0,Reliable banks
+Karnataka Bank,12,146.57,91.651,8.051,0.297,84.34,Commercial bank,0,Reliable banks
+IDFC Bank Ltd.,12,124.876,92.895,7.005,0.099,89.157,Commercial bank,0,Reliable banks
+The Jammu & Kashmir Bank Limited,12,101.25,92.162,6.642,1.194,52.87,Commercial bank,1,High technical-decline banks
+Karur Vysya Bank,12,95.86,92.514,7.186,0.299,83.72,Commercial bank,0,Reliable banks
+JIO PAYMENTS BANK LTD,3,93.723,81.757,17.815,0.425,97.08,Payments bank,2,High business-decline banks
+BANDHAN BANK LIMITED,12,92.207,94.629,4.936,0.436,89.292,Commercial bank,0,Reliable banks
+AU Small Finance Bank,12,80.316,88.395,10.951,0.653,73.975,Small finance bank,0,Reliable banks
+The South Indian Bank Limited,12,75.46,94.432,5.422,0.147,96.28,Commercial bank,0,Reliable banks
+Uttar Pradesh Gramin Bank,3,65.96,90.932,5.021,4.046,46.55,Regional rural bank,1,High technical-decline banks
+Punjab and Sind Bank,12,60.028,89.306,9.543,1.151,77.452,Commercial bank,0,Reliable banks
+City Union Bank,12,57.09,91.848,7.986,0.165,98.28,Commercial bank,0,Reliable banks
+Baroda U.P. Bank,8,56.8,88.77,5.258,5.974,45.17,Commercial bank,1,High technical-decline banks
+Tamilnad Mercantile Bank Limited,11,56.48,92.187,7.286,0.53,76.77,Commercial bank,0,Reliable banks
+Ujjivan Small Finance Bank Limited,12,56.147,89.977,9.549,0.473,84.465,Small finance bank,0,Reliable banks
+NSDL Payments Bank Limited,12,54.784,80.477,17.906,1.618,77.922,Payments bank,2,High business-decline banks
+Slice Small Finance Bank Limited,7,53.9,94.354,5.414,0.229,88.9,Small finance bank,0,Reliable banks
+Rajasthan Gramin Bank,3,50.6,85.242,12.395,2.362,55.44,Regional rural bank,1,High technical-decline banks
+Kerala Gramin Bank,12,50.367,91.564,6.975,1.462,73.605,Regional rural bank,0,Reliable banks
+CHAITANYA GODAVARI GRAMEENA BANK,3,44.93,86.648,12.161,1.198,53.35,Regional rural bank,1,High technical-decline banks
+Karnataka Gramin Bank,12,43.44,87.294,10.811,1.895,62.77,Regional rural bank,1,High technical-decline banks
+Rajasthan Marudhara Gramin Bank,9,43.23,85.245,13.236,1.52,62.57,Regional rural bank,1,High technical-decline banks
+Telangana Grameena Bank,12,43.067,87.588,10.655,1.754,62.87,Regional rural bank,1,High technical-decline banks
+Maharashtra Gramin Bank,12,37.38,84.274,13.837,1.89,51.36,Regional rural bank,1,High technical-decline banks
+Andhra Pradesh Grameena Bank,2,35.7,90.552,8.238,1.21,56.3,Regional rural bank,1,High technical-decline banks
+ESAF Small Finance Bank Ltd,12,34.368,95.67,4.044,0.29,92.479,Small finance bank,0,Reliable banks
+RBL Bank Ltd.,12,32.101,92.6,7.0,0.401,73.291,Commercial bank,0,Reliable banks
+DBS Bank India Limited,12,31.409,92.292,7.493,0.217,88.953,Commercial bank,0,Reliable banks
+Saraswat Co-operative Bank,12,30.812,94.376,5.209,0.415,82.486,Co-operative bank,0,Reliable banks
+Andhra Pragathi Grameena Bank,6,30.31,83.09,13.075,3.836,51.48,Regional rural bank,1,High technical-decline banks
+Equitas Small Finance Bank,11,29.401,90.48,9.372,0.148,92.611,Small finance bank,0,Reliable banks
+Sarva Haryana Gramin Bank,11,26.59,92.028,6.426,1.546,61.261,Regional rural bank,1,High technical-decline banks
+Standard Chartered Bank,5,25.34,95.58,3.982,0.434,66.05,Commercial bank,0,Reliable banks
